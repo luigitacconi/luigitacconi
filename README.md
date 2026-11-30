@@ -1,6 +1,6 @@
 # Hi, I'm Luigi Tacconi
 
-I'm a **Business & Data Analyst** based in Italy, with a background in **Economics, Finance, and Management Control**.
+I'm a **Junior Business & Data Analyst** based in Italy, with a background in **Economics, Finance, and Management Control**.
 
 I work on turning data into clear insights, structured reports, and practical answers for business decisions — combining an economic mindset with hands-on work in **Python, SQL, and Excel**, along with an active interest in **applied AI**.
 
@@ -18,7 +18,7 @@ I work on turning data into clear insights, structured reports, and practical an
 
 - **Education:** Master's degree in Administration, Finance and Control and Bachelor's in Business Administration (University of Tuscia).
 - **Working style:** Curious and practical, combining analytical work with client-facing communication, teamwork, and coordinating small groups.
-- **What I'm looking for:** Roles in data analysis, business reporting, or process improvement within forward-looking teams that make practical use of data and AI.
+- **What I'm looking for:** Roles in data analysis, business reporting, or process improvement within teams that make practical use of data and AI.
 
 ---
 
