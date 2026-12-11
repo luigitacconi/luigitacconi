@@ -10,7 +10,7 @@ I work on turning data into clear insights, structured reports, and practical an
 
 - **Data Analysis & Reporting** — cleaning data, spotting patterns, and building clear visual summaries
 - **Business & Finance** — reading performance, margins, and operational priorities through numbers
-- **Applied AI** — integrating AI tools and models into analytical workflows in a practical way
+- **Applied AI** — integrating LLMs and decision models into analytical workflows in a practical way
 
 ---
 
@@ -24,7 +24,8 @@ I work on turning data into clear insights, structured reports, and practical an
 
 ### Projects
 
-- **[Olist Marketplace Performance](https://github.com/luigitacconi/olist-marketplace-performance)** — End-to-end analysis of a Brazilian e-commerce marketplace covering sales trends, delivery performance, and customer reviews (Python, SQL, Excel).
+- **[England & Wales Bus Network Analytics](https://github.com/luigitacconi/uk-bus-network-analytics)** ([Live Dashboard](https://uk-bus-network-analytics.streamlit.app)) — Automated 24/7 zero-cost ETL pipeline ingesting live UK bus telemetry every 30 min, data-quality auditing across 435k+ official stops (identifying ~51% parked/stale vehicles across 24h), and a public interactive hub dashboard (Python, SQL, GitHub Actions).
+- **[Olist Marketplace Performance](https://github.com/luigitacconi/olist-marketplace-performance)** — End-to-end analysis of 96k+ delivered e-commerce orders covering sales concentration, delivery delays, and automated text classification of 2,700+ customer reviews (Python, SQL, Excel).
 
 ---
 
